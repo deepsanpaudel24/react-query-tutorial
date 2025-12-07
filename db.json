@@ -1,0 +1,205 @@
+{
+  "superheroes": [
+    {
+      "id": 1,
+      "name": "Spider-Man",
+      "universe": "Marvel",
+      "power": "Wall-crawling, Spider-sense, Super agility"
+    },
+    {
+      "id": 2,
+      "name": "Iron Man",
+      "universe": "Marvel",
+      "power": "Genius-level intellect, Powered armor suit"
+    },
+    {
+      "id": 3,
+      "name": "Batman",
+      "universe": "DC",
+      "power": "Peak human condition, Martial arts, Detective skills"
+    },
+    {
+      "id": 4,
+      "name": "Superman",
+      "universe": "DC",
+      "power": "Super strength, Flight, Heat vision, Invulnerability"
+    },
+    {
+      "id": 5,
+      "name": "Wonder Woman",
+      "universe": "DC",
+      "power": "Super strength, Lasso of Truth, Combat skills"
+    },
+    {
+      "id": 6,
+      "name": "Thor",
+      "universe": "Marvel",
+      "power": "God of Thunder, Mjolnir, Weather manipulation"
+    },
+    {
+      "id": 7,
+      "name": "Hulk",
+      "universe": "Marvel",
+      "power": "Superhuman strength, Regeneration, Durability"
+    },
+    {
+      "id": 8,
+      "name": "Flash",
+      "universe": "DC",
+      "power": "Super speed, Time travel, Speed force"
+    },
+    {
+      "id": 9,
+      "name": "Hanuman",
+      "universe": "God",
+      "power": "Father of all superheros"
+    },
+    {
+      "name": "abcd",
+      "universe": "efg",
+      "power": "hij",
+      "id": 10
+    },
+    {
+      "name": "kkk",
+      "universe": "vvv",
+      "power": "nnn",
+      "id": 11
+    },
+    {
+      "name": "nnn",
+      "universe": "vvv",
+      "power": "ccc",
+      "id": 12
+    },
+    {
+      "name": "nnnadfds",
+      "universe": "vvvdsd",
+      "power": "cccvvvv",
+      "id": 13
+    },
+    {
+      "name": "qweqwe",
+      "universe": "qwerew",
+      "power": "were",
+      "id": 14
+    },
+    {
+      "name": "ttttt",
+      "universe": "tttt",
+      "power": "ttt",
+      "id": 15
+    },
+    {
+      "name": "rrr",
+      "universe": "rrr",
+      "power": "rrrr",
+      "id": 16
+    },
+    {
+      "name": "rrrddd",
+      "universe": "rrrddd",
+      "power": "rrrrddd",
+      "id": 17
+    }
+  ],
+  "movies": [
+    {
+      "id": 1,
+      "name": "Spider-Man Homecoming",
+      "universe": "Marvel",
+      "rating": "5/5"
+    },
+    {
+      "id": 2,
+      "name": "Doctor Strange",
+      "universe": "Marvel",
+      "rating": "5/5"
+    },
+    {
+      "id": 3,
+      "name": "Captain America",
+      "universe": "Marvel",
+      "rating": "4.5/5"
+    }
+  ],
+  "users": [
+    {
+      "id": "merocharts@gmail.com",
+      "channelId": "technical-analysis",
+      "name": "Sikinxa"
+    }
+  ],
+  "channels": [
+    {
+      "id": "technical-analysis",
+      "courses": [
+        "Basic technical analysis",
+        "Advance Chart analysis",
+        "SMC"
+      ]
+    }
+  ],
+  "colors": [
+    {
+      "id": 1,
+      "name": "Red",
+      "hex": "#FF0000",
+      "rgb": "255,0,0"
+    },
+    {
+      "id": 2,
+      "name": "Green",
+      "hex": "#00FF00",
+      "rgb": "0,255,0"
+    },
+    {
+      "id": 3,
+      "name": "Blue",
+      "hex": "#0000FF",
+      "rgb": "0,0,255"
+    },
+    {
+      "id": 4,
+      "name": "Yellow",
+      "hex": "#FFFF00",
+      "rgb": "255,255,0"
+    },
+    {
+      "id": 5,
+      "name": "Purple",
+      "hex": "#800080",
+      "rgb": "128,0,128"
+    },
+    {
+      "id": 6,
+      "name": "Orange",
+      "hex": "#FFA500",
+      "rgb": "255,165,0"
+    },
+    {
+      "id": 7,
+      "name": "Pink",
+      "hex": "#FFC0CB",
+      "rgb": "255,192,203"
+    },
+    {
+      "id": 8,
+      "name": "Cyan",
+      "hex": "#00FFFF",
+      "rgb": "0,255,255"
+    },
+    {
+      "id": 9,
+      "name": "Magenta",
+      "hex": "#FF00FF",
+      "rgb": "255,0,255"
+    },
+    {
+      "id": 10,
+      "name": "Brown",
+      "hex": "#A52A2A",
+      "rgb": "165,42,42"
+    }
+  ]
+}
